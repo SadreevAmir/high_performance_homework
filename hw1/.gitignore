@@ -1,0 +1,12 @@
+.DS_Store
+
+# Build outputs
+pi
+least_squares
+jacobi
+bug_parfor
+bug_reduction
+car
+
+# Generated artifacts
+new_car.ppm
