@@ -1,0 +1,13 @@
+*.o
+
+single_cpu_mlp
+data_parallel_mlp
+data_parallel_mlp_mpi
+gpu_mlp
+mpi_gpu_mlp
+
+*_history.csv
+predictions.csv
+*.bin
+*_model_config.json
+model_config.json
